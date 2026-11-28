@@ -260,7 +260,7 @@ Amazon-India-Dashboard/
 ├── README.md                                        ← This file
 │
 ├── data/
-│   └── (original dataset — if present)
+│   └── (original dataset )
 │
 ├── dashboard/
 │   └── Amazon_India_Dashboard_(MANIK_DEY).xlsx      ← Final Excel workbook
